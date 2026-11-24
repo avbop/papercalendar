@@ -13,6 +13,7 @@ calendar = "generate:main"
 
 [tool.uv]
 package = true
+exclude-newer = "5d"
 
 [tool.pytest]
 addopts = ["--doctest-modules"]
