@@ -17,11 +17,12 @@ CHRIST_KING = event(
 
 AF1 = event("Feria (III)", Color.PURPLE, Icon.OP)
 AF2 = event("Feria (II)", Color.PURPLE, Icon.OP)
-A1 = event("First Sunday of Advent (I)", Color.PURPLE, Icon.OP)
-A2 = event("Second Sunday of Advent (I)", Color.PURPLE, Icon.OP)
-A3 = event("Third Sunday of Advent (I)", Color.PINK, Icon.OP)
-A4 = event("Fourth Sunday of Advent (I)", Color.PURPLE, Icon.OP)
+A1 = event("1st Sunday of Advent (I)", Color.PURPLE, Icon.OP)
+A2 = event("2nd Sunday of Advent (I)", Color.PURPLE, Icon.OP)
+A3 = event("3rd Sunday of Advent (I)", Color.PINK, Icon.OP)
+A4 = event("4th Sunday of Advent (I)", Color.PURPLE, Icon.OP)
 C_VIGIL = event("Vigil of the Nativity of the Lord (I)", Color.PURPLE, Icon.OP)
+CHRISTMAS_VIGIL = C_VIGIL
 CHRISTMAS = event("Nativity of the Lord (I)", Color.WHITE, Icon.OP)
 CO = event("Christmas Octave (II)", Color.WHITE, Icon.OP)
 CO_SUN = event("Sunday in the Octave (II)", Color.WHITE, Icon.OP)
@@ -30,12 +31,27 @@ CF = event("Feria (IV)", Color.WHITE, Icon.OP)
 HOLY_FAMILY = event("Holy Family (II)", Color.WHITE, Icon.OP)
 AEF = event("Feria (IV)", Color.GREEN, Icon.OP)
 AE2 = event(
-    "Second Sunday after Epiphany (II)\n(Sunday I after Octave)",
+    "2nd Sunday after Epiphany (II)\n(1st Sunday after Octave)",
     Color.GREEN,
     Icon.OP,
 )
 AE3 = event(
-    "Third Sunday after Epiphany (II)\n(Sunday II after Octave)",
+    "3rd Sunday after Epiphany (II)\n(2nd Sunday after Octave)",
+    Color.GREEN,
+    Icon.OP,
+)
+AE4 = event(
+    "4th Sunday after Epiphany (II)\n(3rd Sunday after Octave)",
+    Color.GREEN,
+    Icon.OP,
+)
+AE5 = event(
+    "5th Sunday after Epiphany (II)\n(4th Sunday after Octave)",
+    Color.GREEN,
+    Icon.OP,
+)
+AE6 = event(
+    "6th Sunday after Epiphany (II)\n(5th Sunday after Octave)",
     Color.GREEN,
     Icon.OP,
 )
@@ -44,10 +60,10 @@ L60 = event("Sexagesima Sunday (II)", Color.PURPLE, Icon.OP)
 L50 = event("Quinquagesima Sunday (II)", Color.PURPLE, Icon.OP)
 ASH_WEDNESDAY = event("Ash Wednesday (I)", Color.PURPLE, Icon.OP)
 LF = event("Feria (III)", Color.PURPLE, Icon.OP)
-L1 = event("First Sunday of Lent (I)", Color.PURPLE, Icon.OP)
-L2 = event("Second Sunday of Lent (I)", Color.PURPLE, Icon.OP)
-L3 = event("Third Sunday of Lent (I)", Color.PURPLE, Icon.OP)
-L4 = event("Fourth Sunday of Lent (I)", Color.PINK, Icon.OP)
+L1 = event("1st Sunday of Lent (I)", Color.PURPLE, Icon.OP)
+L2 = event("2nd Sunday of Lent (I)", Color.PURPLE, Icon.OP)
+L3 = event("3rd Sunday of Lent (I)", Color.PURPLE, Icon.OP)
+L4 = event("4th Sunday of Lent (I)", Color.PINK, Icon.OP)
 PASSION = event("Passion Sunday (I)", Color.PURPLE, Icon.OP)
 L5 = PASSION
 PALM = event("Palm Sunday (I)", Color.PURPLE, Icon.OP)
@@ -65,18 +81,18 @@ EO_SUN = event("Octave of the Resurrection (I)", Color.WHITE, Icon.OP)
 E1 = EO_SUN
 EF = event("Feria (IV)", Color.WHITE, Icon.OP)
 E2 = event(
-    "Second Sunday after Easter (II)\n(Sunday I after Octave)", Color.WHITE, Icon.OP
+    "2nd Sunday after Easter (II)\n(1st Sunday after Octave)", Color.WHITE, Icon.OP
 )
 E3 = event(
-    "Third Sunday after Easter (II)\n(Sunday II after Octave)", Color.WHITE, Icon.OP
+    "3rd Sunday after Easter (II)\n(2nd Sunday after Octave)", Color.WHITE, Icon.OP
 )
 E4 = event(
-    "Fourth Sunday after Easter (II)\n(Sunday III after Octave)",
+    "4th Sunday after Easter (II)\n(3rd Sunday after Octave)",
     Color.WHITE,
     Icon.OP,
 )
 E5 = event(
-    "Fifth Sunday after Easter (II)\n(Sunday IV after Octave)", Color.WHITE, Icon.OP
+    "5th Sunday after Easter (II)\n(4th Sunday after Octave)", Color.WHITE, Icon.OP
 )
 ASCENSION_VIGIL = event("Vigil of the Ascension (II)", Color.WHITE, Icon.OP)
 ASCENSION = event("Ascension of the Lord (I)", Color.WHITE, Icon.OP)
@@ -91,67 +107,117 @@ PO = event("Pentecost Octave (I)", Color.RED, Icon.OP)
 TRINITY = event("Trinity Sunday (I)", Color.WHITE, Icon.OP)
 APF = event("Feria (IV)", Color.GREEN, Icon.OP)
 AP2 = event(
-    "Second Sunday after Pentecost (II)\n(Sunday in the Octave of Corpus Christi)",
+    "2nd Sunday after Pentecost (II)\n(Sunday in the Octave of Corpus Christi)",
     Color.GREEN,
     Icon.OP,
 )
 AP3 = event(
-    "Third Sunday after Pentecost (II)\n(Sunday in the Octave of the Sacred Heart)",
+    "3rd Sunday after Pentecost (II)\n(Sunday in the Octave of the Sacred Heart)",
     Color.GREEN,
     Icon.OP,
 )
 AP4 = event(
-    "Fourth Sunday after Pentecost (II)\n(Sunday II after Octave)",
+    "4th Sunday after Pentecost (II)\n(2nd Sunday after Octave)",
     Color.GREEN,
     Icon.OP,
 )
 AP5 = event(
-    "Fifth Sunday after Pentecost (II)\n(Sunday III after Octave)",
+    "5th Sunday after Pentecost (II)\n(3rd Sunday after Octave)",
     Color.GREEN,
     Icon.OP,
 )
 AP6 = event(
-    "Sixth Sunday after Pentecost (II)\n(Sunday IV after Octave)",
+    "6th Sunday after Pentecost (II)\n(4th Sunday after Octave)",
     Color.GREEN,
     Icon.OP,
 )
 AP7 = event(
-    "Seventh Sunday after Pentecost (II)\n(Sunday V after Octave)",
+    "7th Sunday after Pentecost (II)\n(5th Sunday after Octave)",
     Color.GREEN,
     Icon.OP,
 )
 AP8 = event(
-    "Eighth Sunday after Pentecost (II)\n(Sunday VI after Octave)",
+    "8th Sunday after Pentecost (II)\n(6th Sunday after Octave)",
     Color.GREEN,
     Icon.OP,
 )
 AP9 = event(
-    "Ninth Sunday after Pentecost (II)\n(Sunday VII after Octave)",
+    "9th Sunday after Pentecost (II)\n(7th Sunday after Octave)",
     Color.GREEN,
     Icon.OP,
 )
 AP10 = event(
-    "Tenth Sunday after Pentecost (II)\n(Sunday VIII after Octave)",
+    "10th Sunday after Pentecost (II)\n(8th Sunday after Octave)",
     Color.GREEN,
     Icon.OP,
 )
 AP11 = event(
-    "Eleventh Sunday after Pentecost (II)\n(Sunday IX after Octave)",
+    "11th Sunday after Pentecost (II)\n(9th Sunday after Octave)",
     Color.GREEN,
     Icon.OP,
 )
 AP12 = event(
-    "Twelfth Sunday after Pentecost (II)\n(Sunday X after Octave)",
+    "12th Sunday after Pentecost (II)\n(10th Sunday after Octave)",
     Color.GREEN,
     Icon.OP,
 )
 AP13 = event(
-    "Thirteenth Sunday after Pentecost (II)\n(Sunday XI after Octave)",
+    "13th Sunday after Pentecost (II)\n(11th Sunday after Octave)",
     Color.GREEN,
     Icon.OP,
 )
 AP14 = event(
-    "Fourteenth Sunday after Pentecost (II)\n(Sunday XII after Octave)",
+    "14th Sunday after Pentecost (II)\n(12th Sunday after Octave)",
+    Color.GREEN,
+    Icon.OP,
+)
+AP15 = event(
+    "15th Sunday after Pentecost (II)\n(13th Sunday after Octave)",
+    Color.GREEN,
+    Icon.OP,
+)
+AP16 = event(
+    "16th Sunday after Pentecost (II)\n(14th Sunday after Octave)",
+    Color.GREEN,
+    Icon.OP,
+)
+AP17 = event(
+    "17th Sunday after Pentecost (II)\n(15th Sunday after Octave)",
+    Color.GREEN,
+    Icon.OP,
+)
+AP18 = event(
+    "18th Sunday after Pentecost (II)\n(16th Sunday after Octave)",
+    Color.GREEN,
+    Icon.OP,
+)
+AP19 = event(
+    "19th Sunday after Pentecost (II)\n(17th Sunday after Octave)",
+    Color.GREEN,
+    Icon.OP,
+)
+AP20 = event(
+    "20th Sunday after Pentecost (II)\n(18th Sunday after Octave)",
+    Color.GREEN,
+    Icon.OP,
+)
+AP21 = event(
+    "21st Sunday after Pentecost (II)\n(19th Sunday after Octave)",
+    Color.GREEN,
+    Icon.OP,
+)
+AP22 = event(
+    "22nd Sunday after Pentecost (II)\n(20th Sunday after Octave)",
+    Color.GREEN,
+    Icon.OP,
+)
+AP23 = event(
+    "23nd Sunday after Pentecost (II)\n(21st Sunday after Octave)",
+    Color.GREEN,
+    Icon.OP,
+)
+APLAST = event(
+    "Last Sunday after Pentecost (II)\n(Last Sunday after Octave)",
     Color.GREEN,
     Icon.OP,
 )
@@ -203,6 +269,7 @@ AGNES = event("St. Agnes (III)", Color.RED, Icon.OP)
 VINCENT = event("St. Vincent (III)", Color.RED, Icon.OP)
 RAYMOND_PENAFORT = event("St. Raymond of Peñafort (III)", Color.WHITE, Icon.OP)
 EMERENTIANA = event("St. Emerentiana (m)", Color.RED, Icon.OP)
+PAUL_CONVERSION = event("Conversion of St. Paul (III)", Color.WHITE, Icon.OP)
 TIMOTHY = event("St. Timothy (m)", Color.RED, Icon.OP)
 POLYCARP = event("St. Timothy (m)", Color.RED, Icon.OP)
 JOHN_CHRYSOSTOM = event("St. John Chrysostom (III)", Color.WHITE, Icon.OP)
@@ -211,28 +278,34 @@ PETER_NOLASCUS = event("St. Peter Nolascus (III)", Color.WHITE, Icon.OP)
 FRANCIS_SALES = event("St. Francis de Sales (III)", Color.WHITE, Icon.OP)
 MARTINA = event("St. Martina (m)", Color.RED, Icon.OP)
 JOHN_BOSCO = event("St. John Bosco (III)", Color.WHITE, Icon.OP)
+IGNATIUS = event("St. Ignatius (III)", Color.RED, Icon.OP)
 BLAISE = event("St. Blaise (m)", Color.RED, Icon.OP)
 ANDREW_CORSINI = event("St. Andrew Corsini (III)", Color.WHITE, Icon.OP)
 AGATHA = event("St. Agatha (III)", Color.RED, Icon.OP)
 VEDAST_AMAND = event("Ss. Vedast and Amand (IV)", Color.WHITE, Icon.OP)
 ROMUALD = event("St. Romuald (III)", Color.WHITE, Icon.OP)
+JOHN_MATHA = event("St. John of Matha (III)", Color.WHITE, Icon.OP)
 CYRIL_ALEXANDRIA = event("St. Cyril of Alexandria (III)", Color.WHITE, Icon.OP)
 SCHOLASTICA = event("St. Scholastica (III)", Color.WHITE, Icon.OP)
 SEVEN_FOUNDERS = event("Seven Holy Servite Founders (III)", Color.WHITE, Icon.OP)
 CATHERINE_RICCI = event("St. Catherine de Ricci (III)", Color.WHITE, Icon.OP)
+HENRY_SUSO = event("St. Henry Suso (III)", Color.WHITE, Icon.OP)
 JORDAN_SAXONY = event("St. Jordan of Saxony (III)", Color.WHITE, Icon.OP)
 VALENTINE = event("St. Valentine (m)", Color.RED, Icon.OP)
 REGINALD = event("Bl. Reginald (m)", Color.WHITE, Icon.OP)
 JOHN_FIESOLE = event("Bl. John of Fiesole (m)", Color.WHITE, Icon.OP)
 CHAIR_PETER = event("Chair of St. Peter (II)", Color.WHITE, Icon.OP)
 PETER_DAMIAN = event("St. Peter Damian (III)", Color.WHITE, Icon.OP)
+PETER_CHAIR = event("Chair of St. Peter (III)", Color.WHITE, Icon.OP)
 MATTHIAS = event("St. Matthias (II)", Color.RED, Icon.OP)
+ALBINUS = event("St. Albinus (III)", Color.WHITE, Icon.OP)
 CASIMIR = event("St. Casimir (III)", Color.WHITE, Icon.OP)
 THOMAS_AQUINAS = event("St. Thomas Aquinas (I)", Color.WHITE, Icon.OP)
 JOHN_GOD = event("St. John of God (III)", Color.WHITE, Icon.OP)
 FRANCES_ROME = event("St. Frances of Rome (III)", Color.WHITE, Icon.OP)
 GREGORY = event("St. Gregory the Great (III)", Color.WHITE, Icon.OP)
 PATRICK = event("St. Patrick (III)", Color.WHITE, Icon.OP)
+JOSEPH = event("St. Joseph (I)", Color.WHITE, Icon.OP)
 CYRIL_JERUSALEM = event("St. Cyril of Jerusalem (III)", Color.WHITE, Icon.OP)
 JOSEPH = event("St. Joseph (I)", Color.WHITE, Icon.OP)
 AMBROSE_SANSEDONIUS = event("Bl. Ambrose Sansedonius (m)", Color.WHITE, Icon.OP)
@@ -249,7 +322,7 @@ PAUL_CROSS = event("St. Paul of the Cross (III)", Color.WHITE, Icon.OP)
 LOUIS_MONTFORT = event("St. Louis de Montfort (m)", Color.WHITE, Icon.OP)
 PETER_MARTYR = event("St. Peter Martyr (II)", Color.RED, Icon.OP)
 CATHERINE_SIENA = event("St. Catherine of Siena (II)", Color.WHITE, Icon.OP)
-JOSEPH = event("St. Joseph (I)", Color.WHITE, Icon.OP)
+JOSEPH_WORKER = event("St. Joseph the Worker (I)", Color.WHITE, Icon.OP)
 ATHANASIUS = event("St. Athanasius (III)", Color.WHITE, Icon.OP)
 ALEXANDER = event("Ss. Alexander, Eventius, and Theodulus (m)", Color.RED, Icon.OP)
 MONICA = event("St. Monica (III)", Color.WHITE, Icon.OP)
@@ -300,12 +373,15 @@ BAPTIST_NATIVITY_VIGIL = event(
 )
 BAPTIST_NATIVITY = event("Nativity of St. John the Baptist (I)", Color.WHITE, Icon.OP)
 JOHN_PAUL = event("Ss. John and Paul (III)", Color.RED, Icon.OP)
+PIER_GIORGIO = event("St. Pier Giorgio Frassati (III)", Color.WHITE, Icon.OP)
+PETER_PAUL_VIGIL = event("Vigil of Ss. Peter and Paul (II)", Color.PURPLE, Icon.OP)
 PETER_PAUL = event("Ss. Peter and Paul (I)", Color.RED, Icon.OP)
 PAUL = event("St. Paul (III)", Color.RED, Icon.OP)
 PROCESSUS = event("Ss. Processus and Martinian (m)", Color.RED, Icon.OP)
 IRENAEUS = event("St. Irenaeus (III)", Color.RED, Icon.OP)
 ANTHONY_ZACCARIA = event("St. Anthony Mary Zaccaria (III)", Color.WHITE, Icon.OP)
 BENEDICTXI = event("Bl. Benedict XI (m)", Color.WHITE, Icon.OP)
+JOHN_GORKUM = event("Ss. John of Gorkum and companions (III)", Color.RED, Icon.OP)
 FISHER_MORE = event("Ss. John Fisher and Thomas More (III)", Color.RED, Icon.OP)
 SEVEN_BROTHERS = event("Seven Holy Brothers (III)", Color.RED, Icon.OP)
 IGNATIUS_DELGADO = event(
@@ -336,6 +412,7 @@ FELIX_SIMPLICIUS = event(
 MANNES = event("Bl. Mannes (m)", Color.WHITE, Icon.OP)
 ABDON_SENNEN = event("Ss. Abdon and Sennen (m)", Color.RED, Icon.OP)
 IGNATIUS_LOYOLA = event("St. Ignatius of Loyola (III)", Color.WHITE, Icon.OP)
+GERMAN = event("St. German (m)", Color.WHITE, Icon.OP)
 MACCABEES = event("Holy Maccabees (m)", Color.RED, Icon.OP)
 ALPHONSUS_LIGUORI = event("St. Alphonsus Mary Liguori (III)", Color.WHITE, Icon.OP)
 STEPHENI = event("St. Stephen I (m)", Color.RED, Icon.OP)
@@ -350,6 +427,7 @@ LAWRENCE = event("St. Lawrence (II)", Color.RED, Icon.OP)
 TIBURTIUS = event("St. Tiburtius (m)", Color.RED, Icon.OP)
 CLARE = event("St. Clare (III)", Color.WHITE, Icon.OP)
 HIPPOLYTUS = event("Ss. Hippolytus and companions (m)", Color.RED, Icon.OP)
+EUSEBIUS = event("St. Eusebius (m)", Color.WHITE, Icon.OP)
 JOACHIM = event("St. Joachim (III)", Color.WHITE, Icon.OP)
 HYACINTH = event("St. Hyacinth (III)", Color.WHITE, Icon.OP)
 AGAPITUS = event("St. Agapitus (m)", Color.RED, Icon.OP)
@@ -417,6 +495,11 @@ ALL_SOULS = event("All Souls (II)", Color.BLACK, Icon.OP)
 CHARLES_BORROMEO = event("St. Charles Borromeo (III)", Color.WHITE, Icon.OP)
 VITALIS_AGRICOLA = event("Ss. Vitalis and Agricola (m)", Color.RED, Icon.OP)
 MARTIN_PORRES = event("St. Martin de Porres (III)", Color.WHITE, Icon.OP)
+JEROME_ET_AL = event(
+    "Ss. Jerome, Valentine, Francis, Hyacinth, and companions (III)",
+    Color.RED,
+    Icon.OP,
+)
 BONAVENTURE_ET_AL = event("Bls. Bonaventure and companions (m)", Color.RED, Icon.OP)
 FOUR_CROWNED = event("Four Holy Crowned Martyrs (m)", Color.RED, Icon.OP)
 LATERAN = event("Dedication of the Lateran Basilica (II)", Color.WHITE, Icon.OP)
@@ -456,6 +539,7 @@ JOHN = event("St. John (I)", Color.WHITE, Icon.OP)
 HOLY_INNOCENTS = event("Holy Innocents (II)", Color.RED, Icon.OP)
 THOMAS_BECKET = event("St. Thomas Becket (III)", Color.RED, Icon.OP)
 SYLVESTER = event("St. Sylvester I (III)", Color.WHITE, Icon.OP)
+LITANIES_MINOR = event("Minor Litanies (m)", Color.WHITE, Icon.OP)
 
 PARENTS = event("Deceased Parents O.P.", Color.BLACK, Icon.OP)
 CEMETERIES = event("Those buried in O.P. cemeteries", Color.BLACK, Icon.OP)
