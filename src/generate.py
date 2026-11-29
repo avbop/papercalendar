@@ -144,47 +144,30 @@ def draw_text_with_icon(
 
 
 def wrap_text(text: str, anchor: str, font: ImageFont.ImageFont, args) -> str:
-    """Go through text line-by-line and try to get each line to fit within the width of a day box (as defined by the dimensions in args). Replaces '%' with '\n' starting from the beginning of text. Unused '%' are replaced with ' '.
+    """Go through text line-by-line and try to get each line to fit within the width of a day box (as defined by the dimensions in args). Breaks at single space characters (" ").
     >>> args = parse_args()
-    >>> wrap_text("hello%world", "la", args.event_font, args)
+    >>> wrap_text("hello world", "la", args.event_font, args)
     'hello world'
-    >>> wrap_text("hello world%hello world%hello world%hello world", "la", args.event_font, args)
-    'hello world\\nhello world hello world hello world'
-    >>> wrap_text("hello world hello world%hello world hello world", "la", args.event_font, args)
-    'hello world hello world\\nhello world hello world'
-    >>> wrap_text("first line\\nhello world hello world%hello world hello world", "la", args.event_font, args)
-    'first line\\nhello world hello world\\nhello world hello world'
-    >>> # Test off-by-one error when line can't be wrapped.
     >>> wrap_text("hello world hello world hello world hello world", "la", args.event_font, args)
-    'hello world hello world hello world hello world'
+    'hello world hello world hello world hello\\nworld'
+    >>> wrap_text("first line\\nhello world hello world hello world hello world", "la", args.event_font, args)
+    'first line\\nhello world hello world hello world hello\\nworld'
     """
     lines = text.splitlines()
-    w = args.dx - args.icon_width - 2 * args.icon_text_margin
+    width = args.dx - args.icon_width - 2 * args.icon_text_margin
     for i in range(len(lines)):
-        l = lines[i]
-        t = ImageText.Text(l, font=font)
-        _left, _top, right, _bottom = t.get_bbox((0, 0), anchor=anchor)
-        found = True
-        while right > w and found:
-            c0 = l.count("%")
-            l = l.replace("%", "\n", 1)
-            c1 = l.count("%")
-            if c0 == c1:
-                found = False
-            else:
-                found = True
-            # for j in range(len(l)):
-            #     if l[j] == "%":
-            #         found = True
-            #         modline = l[0:j] + "\n" + modline
-            #         break
-            #     else:
-            #         modline += l[j]
-            # l = modline
-            t = ImageText.Text(l, font=font)
+        words = lines[i].replace(" (", " (").split(" ")
+        l_wrapped = words[0]
+        for w in words[1:]:
+            l_try = l_wrapped + " " + w
+            t = ImageText.Text(l_try, font=font)
             _left, _top, right, _bottom = t.get_bbox((0, 0), anchor=anchor)
-        lines[i] = l
-    return "\n".join(lines).replace("%", " ")
+            if right > width:
+                l_wrapped += "\n" + w
+            else:
+                l_wrapped = l_try
+        lines[i] = l_wrapped.replace(" )", " (")
+    return "\n".join(lines)
 
 
 def color_image(img, color):
