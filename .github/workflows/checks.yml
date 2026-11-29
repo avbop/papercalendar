@@ -1,6 +1,9 @@
 name: checks
 run-name: ${{ github.actor }} is running checks.
 on: [push, pull_request]
+permissions:
+  contents: read
+  packages: read
 jobs:
   uv-check:
     runs-on: ubuntu-latest
