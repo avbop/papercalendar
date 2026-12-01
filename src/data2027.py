@@ -6,9 +6,7 @@ from events import comm, event, mem
 from weeks import week_event
 
 events: list[tuple[int, int, int, week_event | event]] = [
-    (2027, 5, 8, annual.pope_election(2025, 2027)),
-    (2027, 5, 18, annual.pope_inauguration(2025, 2027)),
-    (2027, 1, 3, lit_no_w.C2),
+    (2027, 1, 3, lit_no_w.C3),
     (2027, 1, 10, lit_no_w.OT1),
     (2027, 1, 17, lit_no_w.OT2),
     (2027, 1, 24, lit_no_w.OT3),
@@ -201,7 +199,6 @@ events: list[tuple[int, int, int, week_event | event]] = [
     (2027, 4, 23, lit_no.GEORGE),
     (2027, 4, 24, lit_no.EF),
     (2027, 4, 24, lit_no.FIDELIS),
-    (2027, 4, 24, lit_no.EF),
     (2027, 4, 25, lit_no.E5),
     (2027, 4, 26, lit_no.EF),
     (2027, 4, 27, lit_no.EF),
@@ -229,7 +226,7 @@ events: list[tuple[int, int, int, week_event | event]] = [
     (2027, 5, 12, lit_no.PANCRAS),
     (2027, 5, 13, lit_no.EF),
     (2027, 5, 13, lit_no.OL_FATIMA),
-    (2027, 5, 14, lit_no.MATTHEW),
+    (2027, 5, 14, lit_no.MATTHIAS),
     (2027, 5, 15, lit_no.EF),
     (2027, 5, 16, lit_no.PENTECOST),
     (2027, 5, 17, lit_no.MOTHER_CHURCH),
@@ -262,7 +259,7 @@ events: list[tuple[int, int, int, week_event | event]] = [
     (2027, 6, 2, lit_no.MARCELLINUS_PETER),
     (2027, 6, 3, lit_no.CHARLES_LWANGA),
     (2027, 6, 4, lit_no.SACRED_HEART),
-    (2027, 6, 5, lit_no.IMMACULATE_CONCEPTION),
+    (2027, 6, 5, lit_no.IMMACULATE_HEART),
     (2027, 6, 6, lit_no.OT10),
     (2027, 6, 7, lit_no.OTF),
     (2027, 6, 8, lit_no.OTF),
@@ -922,4 +919,6 @@ events: list[tuple[int, int, int, week_event | event]] = [
     (2027, 12, 29, mem(lit_op.CO, lit_op.THOMAS_BECKET)),
     (2027, 12, 30, lit_op.CO),
     (2027, 12, 31, mem(lit_op.CO, lit_op.SYLVESTER)),
+    (2027, 5, 8, annual.pope_election(2025, 2027)),
+    (2027, 5, 18, annual.pope_inauguration(2025, 2027)),
 ]

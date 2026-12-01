@@ -16,7 +16,7 @@ The icon files should be in a square aspect ratio and should have the following 
     assets/
         birthday.jpg
         generic.jpg
-        missal.jpg
+        no.jpg
         op.jpg
         prayer.jpg
         wedding.jpg

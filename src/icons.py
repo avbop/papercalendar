@@ -2,7 +2,7 @@ from enum import StrEnum
 
 
 class Icon(StrEnum):
-    NO = "missal.jpg"
+    NO = "no.jpg"
     OP = "op.jpg"
     BIRTHDAY = "birthday.jpg"
     WEDDING = "wedding.jpg"

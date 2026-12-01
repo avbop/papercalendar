@@ -1,6 +1,7 @@
 out/
 assets/
 src/local_config.py
+TODO
 
 __pycache__/
 *.py[oc]

@@ -149,12 +149,12 @@ def wrap_text(text: str, anchor: str, font: ImageFont.ImageFont, args) -> str:
     >>> wrap_text("hello world", "la", args.event_font, args)
     'hello world'
     >>> wrap_text("hello world hello world hello world hello world", "la", args.event_font, args)
-    'hello world hello world hello world hello\\nworld'
+    'hello world hello world hello world\\nhello world'
     >>> wrap_text("first line\\nhello world hello world hello world hello world", "la", args.event_font, args)
-    'first line\\nhello world hello world hello world hello\\nworld'
+    'first line\\nhello world hello world hello world\\nhello world'
     """
     lines = text.splitlines()
-    width = args.dx - args.icon_width - 2 * args.icon_text_margin
+    width = args.text_width
     for i in range(len(lines)):
         words = lines[i].replace(" (", " (").split(" ")
         l_wrapped = words[0]
@@ -267,6 +267,9 @@ def parse_args() -> argparse.Namespace:
     args.icon_text_margin = args.icon_height // 3
     args.border_width = 5
     args.text_margin = 40
+    args.text_width = (
+        args.dx - args.icon_width - 2 * args.icon_text_margin - 2 * args.text_margin
+    )
     return args
 
 

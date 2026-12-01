@@ -241,9 +241,7 @@ OL_SORROWS = event("Seven Sorrows of Mary (II)", Color.WHITE, Icon.OP)
 OL_RANSOM = event("Our Lady of Ransom (m)", Color.WHITE, Icon.OP)
 OL_ROSARY = event("Our Lady of the Rosary (I)", Color.WHITE, Icon.OP)
 PRESENTATION_BVM = event("Presentation of Our Lady (III)", Color.WHITE, Icon.OP)
-IMMACULATE_CONCEPTION = event(
-    "Immaculate Conception of Our Lady (I)", Color.WHITE, Icon.OP
-)
+IMMACULATE_CONCEPTION = event("Immaculate Conception (I)", Color.WHITE, Icon.OP)
 PATRONAGE_BVM = event("Patronage of Our Lady (m)", Color.WHITE, Icon.OP)
 
 EMBER_W = event("Ember Wednesday (II)", Color.PURPLE, Icon.OP)

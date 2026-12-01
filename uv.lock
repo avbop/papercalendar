@@ -35,7 +35,7 @@ wheels = [
 
 [[package]]
 name = "papercalendar"
-version = "0.9.0"
+version = "0.2027.0b2"
 source = { editable = "." }
 dependencies = [
     { name = "pillow" },
